@@ -1,0 +1,5 @@
+{
+  "name": "Jersey Custom Dashboard",
+  "description": "A professional SPA for managing custom jersey orders with real-time previews, size matrix management, and Excel export functionality.",
+  "requestFramePermissions": []
+}
